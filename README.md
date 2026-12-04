@@ -6,7 +6,7 @@ Di dalam repositori ini terdapat kumpulan hasil kerja pengolahan dokumen menggun
 
 ---
 
-## 👤 Identitas Mahasiswa
+## Identitas Mahasiswa
 * **Nama:** Luthfia Ardina Ardiani
 * **NIM:** 25030630093
 * **Program Studi:** Matematika S1 — Universitas Negeri Yogyakarta
@@ -14,7 +14,7 @@ Di dalam repositori ini terdapat kumpulan hasil kerja pengolahan dokumen menggun
 
 ---
 
-## 📁 Struktur Isi Repositori
+## Struktur Isi Repositori
 Sesuai dengan ketentuan tugas, repositori ini memuat beberapa jenis file berikut:
 1. **File Notebook EMT (`.en`)**: File sumber hasil praktikum dan perhitungan menggunakan Euler Math Toolbox.
 2. **Folder `Images/`**: Kumpulan file gambar dan grafik pendukung yang dihasilkan dari EMT maupun ilustrasi dokumen.
@@ -24,7 +24,7 @@ Sesuai dengan ketentuan tugas, repositori ini memuat beberapa jenis file berikut
 
 ---
 
-## 📄 Daftar File PDF Hasil Akhir
+## Daftar File PDF Hasil Akhir
 Berikut adalah tautan langsung menuju seluruh dokumen PDF hasil akhir yang telah dikerjakan *(klik pada judul untuk membuka/mengunduh file)*:
 
 * **[1.  Pekan 2: Pengenalan Software Euler Math Toolbox](./TugasAplikom2Luthfia25030630093.pdf)** — *Materi ini membahas penggunaan perangkat lunak gratis Euler Math Toolbox (EMT) dalam aplikasi dan pendidikan matematika. EMT berfungsi untuk menyelesaikan berbagai permasalahan matematika secara simbolik maupun numerik melalui lembar kerja interaktif yang memuat uraian materi, ekspresi matematika, hasil perhitungan, grafik/diagram, hingga multimedia.*
