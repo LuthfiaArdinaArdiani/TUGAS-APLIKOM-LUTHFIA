@@ -7,8 +7,8 @@ Di dalam repositori ini terdapat kumpulan hasil kerja pengolahan dokumen menggun
 ---
 
 ## 👤 Identitas Mahasiswa
-* **Nama:** Agnes Monika Buaton
-* **NIM:** 25030630085
+* **Nama:** Luthfia Ardina Ardiani
+* **NIM:** 25030630093
 * **Program Studi:** Matematika S1 — Universitas Negeri Yogyakarta
 * **Mata Kuliah:** Aplikasi Komputer (SMT60309)
 
@@ -27,9 +27,12 @@ Sesuai dengan ketentuan tugas, repositori ini memuat beberapa jenis file berikut
 ## 📄 Daftar File PDF Hasil Akhir
 Berikut adalah tautan langsung menuju seluruh dokumen PDF hasil akhir yang telah dikerjakan *(klik pada judul untuk membuka/mengunduh file)*:
 
-* **[1.  Pekan 2: Pengenalan Software Euler Math Toolbox](./TugasAplikom2Luthfia25030630093.pdf)** — *Deskripsi singkat mengenai isi materi atau topik praktikum EMT pertama.*
-* **[2. Judul Topik/Materi Kedua](./Nama_File_Kedua.pdf)** — *Deskripsi singkat mengenai isi materi atau topik praktikum EMT kedua.*
-* **[3. Judul Topik/Materi Ketiga](./Nama_File_Ketiga.pdf)** — *Deskripsi singkat mengenai isi materi atau topik praktikum EMT ketiga.*
-* **[4. Judul Topik/Materi Keempat](./Nama_File_Keempat.pdf)** — *Deskripsi singkat mengenai isi materi atau topik praktikum EMT keempat.*
+* **[1.  Pekan 2: Pengenalan Software Euler Math Toolbox](./TugasAplikom2Luthfia25030630093.pdf)** — *Materi ini membahas penggunaan perangkat lunak gratis Euler Math Toolbox (EMT) dalam aplikasi dan pendidikan matematika. EMT berfungsi untuk menyelesaikan berbagai permasalahan matematika secara simbolik maupun numerik melalui lembar kerja interaktif yang memuat uraian materi, ekspresi matematika, hasil perhitungan, grafik/diagram, hingga multimedia.*
+* **[2. Pekan 3-4: Penggunaan Software EMT untuk Aljabar ](./TugasAplikom3Luthfia25030630093.pdf)** — *Materi ini membahas penerapan Euler Math Toolbox (EMT) untuk menyelesaikan berbagai permasalahan Aljabar secara numerik (desimal) maupun simbolik (eksak). Topik yang dicakup meliputi operasi dan penyederhanaan bentuk aljabar, fungsi matematika dan fungsi buatan sendiri, bilangan kompleks, persamaan dan pertidaksamaan (beserta sistemnya), operasi matriks dan vektor, hingga penerapannya dalam menyelesaikan masalah sehari-hari yang dilengkapi uraian teori, contoh perhitungan, serta penjelasan hasilnya. *
+* **[3. Pekan 5-6: Penggunaan Software EMT untuk Plot 2D](./TugasAplikom4Luthfia25030630093.pdf)** — *Materi ini membahas teknik visualisasi dan pembuatan grafik dua dimensi (2D) menggunakan Euler Math Toolbox (EMT). Pembahasan mencakup penggambaran grafik fungsi satu variabel (ekspresi langsung, variabel ekspresi, fungsi numerik, dan simbolik), visualisasi multikurva dan grafik interaktif, kustomisasi label, legenda, warna, dan style, hingga penggambaran fungsi parametrik, implisit, kompleks, daerah arsiran antar kurva, serta bangun segi banyak yang disusun secara sistematis disertai contoh penerapannya.*
+* **[4. Pekan 7-8: Penggunaan Software EMT untuk Plot 3D](./TugasAplikom5Luthfia25030630093.pdf)** — *Materi ini membahas teknik visualisasi dan pembuatan grafik tiga dimensi (3D) menggunakan Euler Math Toolbox (EMT). Pembahasan meliputi penggambaran grafik fungsi dua variabel (ekspresi langsung, variabel ekspresi, fungsi numerik, dan simbolik), plot data dan titik dalam ruang 3D, grafik interaktif dan animasi, fungsi parametrik dan implisit 3D, pengaturan tampilan warna, sudut pandang, kontur, modus anaglif, diagram batang 3D, permukaan benda putar, hingga rendering grafik menggunakan POV-Ray yang disusun secara sistematis disertai contoh penerapannya.*
+* **[4. Pekan 9-10: Menggunakan EMT untuk Kalkulus](./TugasAplikom6Luthfia25030630093.pdf)** — *Materi ini membahas penerapan Euler Math Toolbox (EMT) dalam menyelesaikan berbagai permasalahan Kalkulus secara analitik maupun visual. Pembahasan mencakup konsep, kurva, sifat-sifat, dan aplikasi dari beragam jenis fungsi (aljabar, trigonometri, eksponensial, logaritma, dan komposisi), limit fungsi, turunan, integral tak tentu dan integral tentu, barisan dan deret (termasuk limit dan kekonvergenannya), hingga fungsi multivariabel yang disusun secara sistematis beserta contoh penyelesaiannya menggunakan EMT.*
+* **[4. Pekan 11-12: Menggunakan EMT untuk Geometri ](./TugasAplikom7Luthfia25030630093.pdf)** — *Materi ini membahas penerapan Euler Math Toolbox (EMT) melalui paket geometry.e untuk visualisasi dan perhitungan Geometri Analitik. Pembahasan mencakup pengaturan bidang koordinat, penggambaran objek geometri (titik, garis, segi banyak, lingkaran, serta irisan kerucut seperti elips, parabola, dan hiperbola), penentuan titik tengah, titik potong, garis istimewa pada segitiga, lingkaran dalam dan lingkaran luar, hingga perhitungan jarak, keliling, dan luas bangun datar secara sistematis.*
+* **[4. Pekan 13-14: Menggunakan EMT untuk Statistika](./TugasAplikom8Luthfia25030630093.pdf)** — *Materi ini membahas penerapan Euler Math Toolbox (EMT) dalam pengolahan, analisis, dan visualisasi data Statistika. Pembahasan mencakup pengelolaan data (dalam bentuk matriks, simulasi data acak berdasarkan fungsi distribusi, serta impor/ekspor berkas teks, CSV, maupun data dari internet), analisis statistika deskriptif (frekuensi, rata-rata, simpangan baku, median, kuartil), penyajian tabel data frame dan beragam grafik statistika (diagram kotak, batang, lingkaran, bintang, impuls, histogram, kurva kerapatan probabilitas dan distribusi kumulatif, serta kurva regresi), hingga pelaksanaan berbagai uji statistika.*
 
-> **Catatan:** Pastikan nama file di dalam tanda kurung `(./Nama_File.pdf)` sama persis dengan nama file PDF yang diunggah ke repositori (termasuk huruf besar/kecil dan spasi).
+
