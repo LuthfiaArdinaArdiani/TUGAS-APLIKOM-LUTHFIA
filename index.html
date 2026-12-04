@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Aplikasi Komputer - Luthfia</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f3ff;
+    color: #29233d;
+}
+header {
+    background: linear-gradient(135deg, #312e81, #9333ea);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+header h1 {
+    font-size: clamp(26px, 4vw, 40px);
+    margin-bottom: 20px;
+}
+header p {
+    line-height: 1.6;
+    margin: 6px;
+}
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #ede9fe;
+    box-shadow: 0 5px 20px #312e810c;
+    transition: transform .25s, box-shadow .25s;
+    display: flex;
+    flex-direction: column;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #312e8120;
+}
+.card small {
+    color: #7c3aed;
+    font-weight: bold;
+}
+.card h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+.card p {
+    color: #64748b;
+    line-height: 1.6;
+    font-size: 14px;
+    flex-grow: 1;
+}
+a {
+    display: inline-block;
+    background: #7c3aed;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 9px;
+    text-align: center;
+    text-decoration: none;
+    transition: background .2s;
+}
+a:hover {
+    background: #5b21b6;
+}
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #64748b;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Portofolio Aplikasi Komputer</h1>
+    <p><strong>Luthfia Ardina Ardiani</strong></p>
+    <p>NIM: 25030630093</p>
+    <p>Matematika S1 | Universitas Negeri Yogyakarta</p>
+</header>
+
+<main>
+    <h1>Kumpulan Tugas EMT</h1>
+    <p>Dokumentasi pembelajaran Euler Math Toolbox.</p>
+    <div class="grid" id="tugas"></div>
+</main>
+
+<footer>
+    Tugas Akhir Semester Aplikasi Komputer
+    <br>
+    Universitas Negeri Yogyakarta
+</footer>
+
+<script>
+const materi = [
+    ["Pengenalan EMT",
+     "Pengenalan software Euler Math Toolbox."],
+    ["Aljabar",
+     "Operasi aljabar, persamaan, matriks dan vektor."],
+    ["Plot 2D",
+     "Visualisasi fungsi dan grafik dua dimensi."],
+    ["Plot 3D",
+     "Visualisasi permukaan dan grafik tiga dimensi."],
+    ["Kalkulus",
+     "Limit, turunan, integral, barisan dan deret."],
+    ["Geometri",
+     "Geometri analitik dan visualisasi bangun datar."],
+    ["Statistika",
+     "Pengolahan, analisis dan visualisasi data."]
+];
+
+document.getElementById("tugas").innerHTML =
+    materi.map((item, i) => `
+        <div class="card">
+            <small>TUGAS ${i + 1}</small>
+            <h2>${item[0]}</h2>
+            <p>${item[1]}</p>
+            <a href="./TugasAplikom${i + 2}Luthfia25030630093.pdf"
+               target="_blank" rel="noopener">
+                Lihat Tugas PDF
+            </a>
+        </div>
+    `).join("");
+</script>
+
+</body>
+</html>
