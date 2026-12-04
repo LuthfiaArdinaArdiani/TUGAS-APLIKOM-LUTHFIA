@@ -1,6 +1,6 @@
 # Tugas Akhir Semester - Aplikasi Komputer (Matematika S1 UNY)
 
-Repositori ini dibuat untuk memenuhi tugas akhir semester pada mata kuliah **Aplikasi Komputer (SMT60309)**, Program Studi Matematika S1, Universitas Negeri Yogyakarta. 
+Repositori ini dibuat untuk memenuhi tugas akhir semester pada mata kuliah **Aplikasi Komputer**, Program Studi Matematika S1, Universitas Negeri Yogyakarta. 
 
 Di dalam repositori ini terdapat kumpulan hasil kerja pengolahan dokumen menggunakan **Euler Math Toolbox (EMT)**, **LaTeX**, dan **Markdown**.
 
@@ -10,7 +10,7 @@ Di dalam repositori ini terdapat kumpulan hasil kerja pengolahan dokumen menggun
 * **Nama:** Luthfia Ardina Ardiani
 * **NIM:** 25030630093
 * **Program Studi:** Matematika S1 — Universitas Negeri Yogyakarta
-* **Mata Kuliah:** Aplikasi Komputer (SMT60309)
+* **Mata Kuliah:** Aplikasi Komputer
 
 ---
 
